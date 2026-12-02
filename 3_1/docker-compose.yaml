@@ -3,6 +3,7 @@ services:
     image: aalex42/express-app:latest
     ports:
       - 127.0.0.1:8080:8080
+    container_name: express-app
     
 
   watchtower:
@@ -11,5 +12,5 @@ services:
       - WATCHTOWER_POLL_INTERVAL=60
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-    command: ["aalex42/express-app:latest"]
+    command: ["express-app"]
     container_name: watchtower    
