@@ -25,6 +25,6 @@ jobs:
     - name: Build and Push
       uses: docker/build-push-action@v7
       with:
-        context: .
+        context: ./3_1/
         push: true
         tags: ${{ secrets.DOCKER_USERNAME }}/express-app:latest
